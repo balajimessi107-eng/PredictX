@@ -1,0 +1,57 @@
+[
+  {
+    "source": "cnc_spindle_maintenance_manual.txt",
+    "chunk_id": 1,
+    "text": "PREDICTX INDUSTRIAL EQUIPMENT MANUAL\nDocument ID: MAN-CNC-2025\nEquipment: CNC Milling Spindle Series M101\u2013M104 & Precision Lathe Drives"
+  },
+  {
+    "source": "cnc_spindle_maintenance_manual.txt",
+    "chunk_id": 2,
+    "text": "1. VIBRATION DIAGNOSTICS & CAUSES\nHigh vibration (above 4.5 mm/s RMS) is primarily caused by worn spindle bearings, rotor imbalance, loose mounting bolts, or shaft misalignment.\nWhen vibration exceeds 5.5 mm/s RMS, immediate shutdown and bearing inspection are mandatory to prevent catastrophic spindle seizure.\nRecommended maintenance for high vibration:\n- Perform laser shaft alignment verification.\n- Inspect angular-contact spindle bearings for pitting, spalling, or brinelling.\n- Verify foundation anchor bolts are torqued to 85 Nm."
+  },
+  {
+    "source": "cnc_spindle_maintenance_manual.txt",
+    "chunk_id": 3,
+    "text": "- Verify foundation anchor bolts are torqued to 85 Nm.\n- Rebalance tool holder assembly to ISO 1940 G2.5 grade."
+  },
+  {
+    "source": "cnc_spindle_maintenance_manual.txt",
+    "chunk_id": 4,
+    "text": "2. THERMAL & LUBRICATION SYSTEM\nNormal process operating temperature is 306 K to 312 K.\nHigh temperature above 314 K indicates degraded lubrication oil, clogged oil mist nozzles, or restricted coolant chiller flow.\nRecommended maintenance for high temperature:\n- Check ISO VG 32 spindle lubrication oil level and inspect for metallic contamination.\n- Flush heat exchanger cooling channels and verify chiller flow rate >= 18 L/min.\n- Replace inline lubrication filter cartridge every 1,500 operating hours."
+  },
+  {
+    "source": "cnc_spindle_maintenance_manual.txt",
+    "chunk_id": 5,
+    "text": "3. REPLACEMENT INTERVALS & PREVENTIVE SCHEDULE\n- Angular-contact spindle bearings replacement interval: every 8,000 operating hours or 12 months, whichever occurs first.\n- Cutting tool inserts replacement interval: every 200 tool wear minutes or when flank wear exceeds 0.3 mm.\n- Drive V-belts replacement interval: every 4,000 operating hours.\n- Lubrication oil change interval: every 2,000 operating hours or 6 months."
+  },
+  {
+    "source": "cnc_spindle_maintenance_manual.txt",
+    "chunk_id": 6,
+    "text": "4. MOTOR & RPM TROUBLESHOOTING\nLow RPM below 1,200 rpm under load suggests VFD inverter current limiting, worn motor brushes, slipping drive belts, or excessive mechanical drag.\nRecommended maintenance for low RPM:\n- Inspect drive motor phase current balance and VFD fault logs.\n- Check drive belt tension and inspect pulley grooves for wear."
+  },
+  {
+    "source": "hydraulic_press_manual.txt",
+    "chunk_id": 1,
+    "text": "PREDICTX HYDRAULIC & FORMING PRESS MANUAL\nDocument ID: MAN-HYD-2025\nEquipment: Hydraulic Press B1 (M103) & Heavy Stamping Press B2 (M104)"
+  },
+  {
+    "source": "hydraulic_press_manual.txt",
+    "chunk_id": 2,
+    "text": "1. HYDRAULIC PRESSURE SYSTEM\nNominal operating pressure is 6.0 to 7.0 bar in the pilot circuit and 180 to 220 bar in the main ram cylinder.\nLow pressure (pilot pressure dropping below 4.5 bar) is caused by internal cylinder seal bypass, clogged suction strainers, pump cavitation, or a stuck proportional relief valve.\nRecommended maintenance for low pressure:\n- Inspect hydraulic system hoses, fittings, and manifold blocks for external leaks.\n- Replace 10-micron return-line hydraulic filter elements."
+  },
+  {
+    "source": "hydraulic_press_manual.txt",
+    "chunk_id": 3,
+    "text": "- Replace 10-micron return-line hydraulic filter elements.\n- Check nitrogen accumulator pre-charge pressure (minimum 90% of nominal).\n- Test proportional relief valve calibration and pump volumetric efficiency."
+  },
+  {
+    "source": "hydraulic_press_manual.txt",
+    "chunk_id": 4,
+    "text": "2. PREVENTIVE REPLACEMENT INTERVALS\n- Hydraulic oil (ISO VG 46) replacement interval: every 3,000 operating hours or annually.\n- Hydraulic return and suction filters replacement interval: every 1,000 operating hours.\n- Main ram Viton seals replacement interval: every 10,000 operating cycles or 18 months.\n- Pressure relief valve inspection interval: every 6 months."
+  },
+  {
+    "source": "hydraulic_press_manual.txt",
+    "chunk_id": 5,
+    "text": "3. SAFETY LOCKOUT / TAGOUT\nBefore opening any hydraulic manifold or inspecting bearings, isolate main 480V breaker, bleed accumulator pressure to 0 bar, and verify zero energy state."
+  }
+]
